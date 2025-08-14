@@ -1,0 +1,23 @@
+{
+  "name": "node-practice",
+  "version": "1.0.0",
+  "description": "\"notes maker\"",
+  "main": "first.js",
+  "scripts": {
+    "test": "hello",
+    "dev": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "new"
+  },
+  "keywords": [
+    "line"
+  ],
+  "author": "shubham",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}
